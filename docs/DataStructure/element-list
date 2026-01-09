@@ -1,0 +1,9 @@
+pt.ipp.ed.collections.common
+pt.ipp.ed.collections.exceptions
+pt.ipp.ed.collections.graph
+pt.ipp.ed.collections.interfaces
+pt.ipp.ed.collections.list
+pt.ipp.ed.collections.queue
+pt.ipp.ed.collections.stack
+pt.ipp.ed.collections.trees
+pt.ipp.ed.collections.utils

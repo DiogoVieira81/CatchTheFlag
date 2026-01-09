@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"pt.ipp.ed.catchTheFlag.exceptions"},{"l":"pt.ipp.ed.catchTheFlag.game"},{"l":"pt.ipp.ed.catchTheFlag.game.bots"},{"l":"pt.ipp.ed.catchTheFlag.interfaces"},{"l":"pt.ipp.ed.catchTheFlag.IO"}];updateSearchResults();

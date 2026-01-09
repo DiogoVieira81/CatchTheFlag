@@ -1,0 +1,5 @@
+rootProject.name = 'CatchTheFlag'
+include 'DataStructures'
+include 'ConsoleApp'
+include 'GameLogic'
+
